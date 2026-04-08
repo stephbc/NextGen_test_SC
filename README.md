@@ -13,5 +13,6 @@
 
 ## Run using the command:
 
-```python ngtest.py
+```
+python ngtest.py
 ```
